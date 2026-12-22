@@ -11,6 +11,8 @@ This repository contains the public releases and user documentation for Risk Tra
 
 If Risk Trader is useful to you, you can voluntarily support its continued development.
 
+When donating via Wise, please enter **Risk Trader** as your payment reference.
+
 ## Download
 
 **[Download latest JAR](https://github.com/VladCyber/MotiveWave-Risk-Trader-Downloads/releases/latest/download/motivewave-risk-trader.jar)**

@@ -11,6 +11,8 @@ Ovaj repozitorijum sadrži javna izdanja i korisničko uputstvo za Risk Trader.
 
 Ako ti Risk Trader koristi, možeš dobrovoljno podržati njegov dalji razvoj.
 
+Prilikom donacije preko Wise-a, molimo te da kao referencu uplate navedeš **Risk Trader**.
+
 ## Preuzimanje / Download
 
 **[Preuzmi najnoviji JAR / Download latest JAR](https://github.com/VladCyber/MotiveWave-Risk-Trader-Downloads/releases/latest/download/motivewave-risk-trader.jar)**
